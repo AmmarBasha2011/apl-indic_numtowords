@@ -1,20 +1,20 @@
 {
-  "name": "indic_numtowords",
-  "package": "indic_numtowords",
-  "version": "1.0.0",
-  "title": "مكتبة indic_numtowords — مكتبة indic_numtowords للغة APL للغة APL",
-  "description": "مكتبة indic_numtowords للغة APL. كلمات عربية للغة APL تلف حزمة indic_numtowords.",
-  "entry": "indic_numtowords_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "indic_numtowords"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "indic_numtowords"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-indic_numtowords"
+ "name": "indic_numtowords",
+ "package": "indic_numtowords",
+ "version": "1.0.0",
+ "title": "مكتبة indic_numtowords للغة APL",
+ "description": "مكتبة indic_numtowords للغة APL. كلمات عربية للغة APL تلف حزمة indic_numtowords.",
+ "entry": "indic_numtowords_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "indic_numtowords"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "indic_numtowords"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-indic_numtowords"
 }
