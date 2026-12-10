@@ -3,7 +3,7 @@
  "package": "indic_numtowords",
  "version": "1.0.0",
  "title": "مكتبة indic_numtowords للغة APL",
- "description": "مكتبة indic_numtowords للغة APL. كلمات عربية للغة APL تلف حزمة indic_numtowords.",
+ "description": "تحويل الأرقام إلى كلمات بالهندية والإنجليزية بأسماء عربية: صياغة الأعداد ونصوصها.",
  "entry": "indic_numtowords_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
