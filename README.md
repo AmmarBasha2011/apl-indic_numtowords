@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة indic_numtowords للغة APL
 
 مكتبة indic_numtowords للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `indic_numtowords`.
